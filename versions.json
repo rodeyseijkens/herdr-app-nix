@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "0.1.19",
+    "version": "0.1.20",
     "hashes": {
-      "x86_64-linux": "sha256-a1N3wj7pdXyEeR1ON0+c1TkwxSjZgCB6jwk0jw7f7zk=",
-      "aarch64-linux": "sha256-G3rK7KfvmP2zpVTK+/sL4zr155g+OcCCgSwgAQT7U2A="
+      "x86_64-linux": "sha256-1Supe3KzGeBFe8z5dInL6ltjb9v7+OUHMvt9F8K80tQ=",
+      "aarch64-linux": "sha256-3tJ61/weI5MqTblR9Ctrj3kZvVdHf+PL3IovaZIqb/Q="
     }
   },
   "core": {
